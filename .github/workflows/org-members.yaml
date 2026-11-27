@@ -11,6 +11,7 @@ jobs:
     name: Check for a recommendation
     if: github.repository_owner == 'syncthing'
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
 
       - uses: docker://ghcr.io/calmh/github-org-members:latest
